@@ -772,6 +772,20 @@ h2 { font-size: clamp(34px, 4.4vw, 54px); font-weight: 700; }
 .plan .btn-block { margin-top: auto; }
 .price-then { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .price-then strong { color: var(--text); font-weight: 600; }
+.club-rate { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.rate-badge {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(76, 243, 90, .5);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
 .free-badge {
   display: inline-block;
   margin-right: 6px;

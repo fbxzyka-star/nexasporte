@@ -118,6 +118,8 @@ T = [
     ('<p class="plan-desc">Pay once. <strong class="accent">The website is yours!</strong></p>',
      '<p class="plan-desc">Eén keer betalen. <strong class="accent">De website is van jou!</strong></p>'),
     ('<span class="per">one-off</span>', '<span class="per">eenmalig</span>'),
+    ('<span class="rate-badge">Club rate</span> For non-profit clubs (vzw / asbl). Private academies &amp; companies: €300.',
+     '<span class="rate-badge">Clubtarief</span> Voor non-profitclubs (vzw / asbl). Privé-academies &amp; bedrijven: €300.'),
     ('<span class="free-badge">1st year free</span> After that <strong>€80 / year</strong> for hosting, domain, security &amp; updates. Cancel anytime.',
      '<span class="free-badge">1e jaar gratis</span> Daarna <strong>€80 / jaar</strong> voor hosting, domein, beveiliging &amp; updates. Altijd opzegbaar.'),
     ('<li>Your website, built and launched</li>\n              <li>Lowest cost over the years</li>\n              <li>Personal support from a real person</li>',
