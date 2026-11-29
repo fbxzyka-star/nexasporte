@@ -251,21 +251,25 @@
     </section>
 
     <!-- ============ PRICING ============ -->
-    <section class="section section-alt" id="pricing">
+    <section class="section section-alt" id="pricing" data-aud="np">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow">Prijzen</p>
           <h2>Twee eenvoudige manieren <span class="accent">om online te gaan.</span></h2>
-          <p class="section-sub">Dezelfde professionele website, dezelfde zorg. Kies wat past bij het budget van je club.</p>
+          <p class="section-sub">Dezelfde professionele website, dezelfde zorg. Speciale tarieven voor non-profitclubs.</p>
         </header>
+
+        <div class="audience-toggle reveal" role="group" aria-label="Kies je type organisatie">
+          <button type="button" class="aud-btn" data-aud="np" aria-pressed="true">Non-profitclub <small>vzw / asbl</small></button>
+          <button type="button" class="aud-btn" data-aud="pr" aria-pressed="false">Privé-academie <small>of bedrijf</small></button>
+        </div>
 
         <div class="pricing-grid">
           <article class="card plan reveal">
             <h3>Eenmalige aankoop</h3>
             <p class="plan-desc">Eén keer betalen. <strong class="accent">De website is van jou!</strong></p>
-            <p class="price"><span class="cur">€</span>150<span class="per">eenmalig</span></p>
-            <p class="club-rate"><span class="rate-badge">Clubtarief</span> Voor non-profitclubs (vzw / asbl). Privé-academies &amp; bedrijven: €300.</p>
-            <p class="price-then"><span class="free-badge">1e jaar gratis</span> Daarna <strong>€80 / jaar</strong> voor hosting, domein, beveiliging &amp; updates. Altijd opzegbaar.</p>
+            <p class="price"><span class="cur">€</span><span class="only-np">180</span><span class="only-pr">320</span><span class="per">eenmalig</span></p>
+                        <p class="price-then"><span class="free-badge">1e jaar gratis</span> Daarna <strong>€80 / jaar</strong> voor hosting, domein, beveiliging &amp; updates. Altijd opzegbaar.</p>
             <ul class="checklist">
               <li>Je website, gebouwd en gelanceerd</li>
               <li>Laagste kost op lange termijn</li>
@@ -282,7 +286,7 @@
             <span class="plan-tag">Geen opstartkosten</span>
             <h3>Maandabonnement</h3>
             <p class="plan-desc">Start vandaag zonder grote investering.</p>
-            <p class="price"><span class="cur">€</span>30<span class="per">/ maand</span></p>
+            <p class="price"><span class="cur">€</span><span class="only-np">20</span><span class="only-pr">30</span><span class="per">/ maand</span></p>
             <p class="price-then"><strong>€0</strong> opstartkosten · domein, hosting, beveiliging &amp; updates inbegrepen</p>
             <ul class="checklist">
               <li>Je website, gebouwd en gelanceerd</li>
@@ -292,7 +296,7 @@
             </ul>
             <p class="plan-extra">
               <span class="extra-label">Optioneel</span>
-              Na 6 betaalde maanden kun je je website volledig overkopen voor <strong>€150</strong> en verdergaan aan €80 / jaar. Gepauzeerde maanden tellen niet mee.
+              Na 6 betaalde maanden kun je je website volledig overkopen voor <strong>€<span class="only-np">80</span><span class="only-pr">150</span></strong> en verdergaan aan €80 / jaar. Gepauzeerde maanden tellen niet mee.
             </p>
             <a href="#contact" class="btn btn-primary btn-block" data-plan="Monthly Plan">Kies maandabonnement</a>
           </article>

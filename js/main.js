@@ -222,6 +222,16 @@
     revealEls.forEach(function (el) { el.classList.add("in"); });
   }
 
+  /* ---------- Pricing: non-profit / private toggle ---------- */
+  var pricing = document.getElementById("pricing");
+  var audBtns = document.querySelectorAll(".aud-btn");
+  audBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      pricing.setAttribute("data-aud", btn.getAttribute("data-aud"));
+      audBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+    });
+  });
+
   /* ---------- Pricing buttons pre-select the plan ---------- */
   var planSelect = document.getElementById("plan-select");
   document.querySelectorAll("[data-plan]").forEach(function (btn) {

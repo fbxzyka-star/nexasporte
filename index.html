@@ -250,21 +250,25 @@
     </section>
 
     <!-- ============ PRICING ============ -->
-    <section class="section section-alt" id="pricing">
+    <section class="section section-alt" id="pricing" data-aud="np">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow">Pricing</p>
           <h2>Two simple ways <span class="accent">to get online.</span></h2>
-          <p class="section-sub">Same professional website, same care. Pick what suits your club’s budget.</p>
+          <p class="section-sub">Same professional website, same care. Special rates for non-profit clubs.</p>
         </header>
+
+        <div class="audience-toggle reveal" role="group" aria-label="Choose your organisation type">
+          <button type="button" class="aud-btn" data-aud="np" aria-pressed="true">Non-profit club <small>vzw / asbl</small></button>
+          <button type="button" class="aud-btn" data-aud="pr" aria-pressed="false">Private academy <small>or company</small></button>
+        </div>
 
         <div class="pricing-grid">
           <article class="card plan reveal">
             <h3>Direct Buy</h3>
             <p class="plan-desc">Pay once. <strong class="accent">The website is yours!</strong></p>
-            <p class="price"><span class="cur">€</span>150<span class="per">one-off</span></p>
-            <p class="club-rate"><span class="rate-badge">Club rate</span> For non-profit clubs (vzw / asbl). Private academies &amp; companies: €300.</p>
-            <p class="price-then"><span class="free-badge">1st year free</span> After that <strong>€80 / year</strong> for hosting, domain, security &amp; updates. Cancel anytime.</p>
+            <p class="price"><span class="cur">€</span><span class="only-np">180</span><span class="only-pr">320</span><span class="per">one-off</span></p>
+                        <p class="price-then"><span class="free-badge">1st year free</span> After that <strong>€80 / year</strong> for hosting, domain, security &amp; updates. Cancel anytime.</p>
             <ul class="checklist">
               <li>Your website, built and launched</li>
               <li>Lowest cost over the years</li>
@@ -281,7 +285,7 @@
             <span class="plan-tag">No upfront cost</span>
             <h3>Monthly Plan</h3>
             <p class="plan-desc">Start today without a big investment.</p>
-            <p class="price"><span class="cur">€</span>30<span class="per">/ month</span></p>
+            <p class="price"><span class="cur">€</span><span class="only-np">20</span><span class="only-pr">30</span><span class="per">/ month</span></p>
             <p class="price-then"><strong>€0</strong> to get started · domain, hosting, security &amp; updates included</p>
             <ul class="checklist">
               <li>Your website, built and launched</li>
@@ -291,7 +295,7 @@
             </ul>
             <p class="plan-extra">
               <span class="extra-label">Optional</span>
-              After 6 paid months you can buy your website outright for <strong>€150</strong> and continue at €80 / year. Paused months don’t count towards the 6.
+              After 6 paid months you can buy your website outright for <strong>€<span class="only-np">80</span><span class="only-pr">150</span></strong> and continue at €80 / year. Paused months don’t count towards the 6.
             </p>
             <a href="#contact" class="btn btn-primary btn-block" data-plan="Monthly Plan">Choose Monthly Plan</a>
           </article>

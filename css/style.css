@@ -772,20 +772,32 @@ h2 { font-size: clamp(34px, 4.4vw, 54px); font-weight: 700; }
 .plan .btn-block { margin-top: auto; }
 .price-then { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .price-then strong { color: var(--text); font-weight: 600; }
-.club-rate { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.5; }
-.rate-badge {
-  display: inline-block;
-  margin-right: 6px;
-  padding: 2px 10px;
+/* audience toggle */
+#pricing[data-aud="np"] .only-pr,
+#pricing[data-aud="pr"] .only-np { display: none; }
+.audience-toggle {
+  display: flex;
+  width: max-content;
+  max-width: 100%;
+  margin: -24px auto 40px;
+  padding: 5px;
+  border: 1px solid var(--border-strong);
   border-radius: 999px;
-  border: 1px solid rgba(76, 243, 90, .5);
-  color: var(--green);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  vertical-align: 1px;
+  background: var(--surface-solid);
 }
+.aud-btn {
+  padding: 11px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: 600 15px/1.2 var(--font);
+  cursor: pointer;
+  transition: background-color .25s ease, color .25s ease;
+}
+.aud-btn small { display: block; font-size: 12px; font-weight: 400; opacity: .8; }
+.aud-btn:hover { color: var(--text); }
+.aud-btn[aria-pressed="true"] { background: var(--green); color: #031105; }
 .free-badge {
   display: inline-block;
   margin-right: 6px;
@@ -1095,6 +1107,8 @@ h2 { font-size: clamp(34px, 4.4vw, 54px); font-weight: 700; }
   .section { padding: 76px 0; }
   .section-head { margin-bottom: 44px; }
   .feature-grid, .pricing-grid, .values, .field-row { grid-template-columns: 1fr; }
+  .audience-toggle { width: 100%; margin-top: -12px; }
+  .aud-btn { flex: 1; padding: 10px 8px; font-size: 14px; }
   .plan-includes { padding: 20px 18px; text-align: left; }
   .plan-includes ul { flex-direction: column; }
   .feature, .plan, .step { padding: 30px 24px; }
