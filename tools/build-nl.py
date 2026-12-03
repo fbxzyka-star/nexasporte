@@ -197,6 +197,7 @@ T = [
     # --- footer ---
     ('<a href="#features">Features</a>\n        <a href="#pricing">Pricing</a>\n        <a href="#about">About</a>\n        <a href="#contact">Contact</a>\n        <a href="privacy.html">Privacy Policy</a>',
      '<a href="#features">Functies</a>\n        <a href="#pricing">Prijzen</a>\n        <a href="#about">Over ons</a>\n        <a href="#contact">Contact</a>\n        <a href="privacy.html">Privacybeleid</a>'),
+    ('All projects are contracted and invoiced through Smart Belgium.', 'Alle projecten worden gecontracteerd en gefactureerd via Smart Belgium.'),
     ('<span>Proud digital sponsor of <strong>FC Vezhdanisht</strong></span>',
      '<span>Trotse digitale sponsor van <strong>FC Vezhdanisht</strong></span>'),
 ]
